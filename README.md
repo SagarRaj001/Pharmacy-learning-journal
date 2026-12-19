@@ -60,22 +60,31 @@ This repository contains practical projects developed while learning Python, pha
 1. 🐍 Python Programming Projects
 
 Project| Description
+
 •Pharmacy Bill Calculator| Calculates medicine bills and total costs.
+
 •Pharmacy Management System| Implements basic pharmacy management operations.
+
 •Medicine Information System| Stores, searches and displays medicine information.
 
 2. 📊 Pharmaceutical Data Analysis
 
 Project| Concepts & Applications
+
 •Pandas Data Analysis| DataFrames, data manipulation and analysis.
+
 •Statistical Analysis| Mean, variance and standard deviation.
+
 •Treatment Response Summary| Before-and-after treatment comparisons and percentage changes.
+
 •Correlation Analysis| Examining relationships between pharmaceutical research variables.
+
 •Linear Regression| Modelling relationships and predicting outcomes.
 
 3. 🤖 Machine Learning Projects
 
 Project| Concepts Covered
+
 •Machine Learning Model Evaluation| Train-test split, linear regression, predictions, MAE, MSE and R².
 
 ---
