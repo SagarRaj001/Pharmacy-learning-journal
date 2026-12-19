@@ -52,42 +52,34 @@ Development Tools
 Currently learning and developing practical experience with these technologies.
 
 ---
-
 📂 My Projects
 
-This repository contains practical projects developed while learning Python, pharmaceutical data analysis and machine learning.
+This repository contains practical projects developed throughout my learning journey in Python programming, pharmaceutical data analysis, statistics and machine learning.
 
 1. 🐍 Python Programming Projects
 
 Project| Description
+"Pharmacy Bill Calculator" (Pharmacy_bill_calculator.py)| Calculates medicine bills and total costs.
+"Pharmacy Management System" (Pharmacy_Management_System_.py)| Implements basic pharmacy management operations.
+"Medicine Information System" (Medicine_information_system.py)| Stores, searches and displays medicine information.
 
-•Pharmacy Bill Calculator| Calculates medicine bills and total costs.
+2. 📊 Pharmaceutical Data Analysis & Statistics
 
-•Pharmacy Management System| Implements basic pharmacy management operations.
-
-•Medicine Information System| Stores, searches and displays medicine information.
-
-2. 📊 Pharmaceutical Data Analysis
-
-Project| Concepts & Applications
-
-•Pandas Data Analysis| DataFrames, data manipulation and analysis.
-
-•Statistical Analysis| Mean, variance and standard deviation.
-
-•Treatment Response Summary| Before-and-after treatment comparisons and percentage changes.
-
-•Correlation Analysis| Examining relationships between pharmaceutical research variables.
-
-•Linear Regression| Modelling relationships and predicting outcomes.
+Project| Description
+"Pandas Data Analysis" (Pandas_data_spreadsheet.py)| DataFrames, data manipulation and analysis using Pandas.
+"Analysis of Data" (Analysis_of_data.py)| Practical data analysis using Python.
+"Standard Deviation & Treatment Response Summary" (Standard_deviation%26TRS.py)| Statistical calculations, standard deviation and treatment response analysis.
+"Correlation & Regression Analysis" (Correlation_Regression_Analysis.py)| Studies relationships between variables and performs regression-based predictions.
 
 3. 🤖 Machine Learning Projects
 
-Project| Concepts Covered
-
-•Machine Learning Model Evaluation| Train-test split, linear regression, predictions, MAE, MSE and R².
+Project| Description
+"Machine Learning Model Evaluation" (1st_ML_model_evaluation_project.py)| Implements train-test splitting, linear regression, predictions and model evaluation using MAE, MSE and R².
 
 ---
+
+More projects coming soon....
+
 
 📚 My Learning Journey
 
