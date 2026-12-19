@@ -58,23 +58,31 @@ This repository contains practical projects developed throughout my learning jou
 
 1. 🐍 Python Programming Projects
 
-Project| Description
-"Pharmacy Bill Calculator" (Pharmacy_bill_calculator.py)| Calculates medicine bills and total costs.
-"Pharmacy Management System" (Pharmacy_Management_System_.py)| Implements basic pharmacy management operations.
-"Medicine Information System" (Medicine_information_system.py)| Stores, searches and displays medicine information.
+| Project | Description |
+
+| [Pharmacy Bill Calculator](Pharmacy_bill_calculator.py) | Calculates medicine bills and total costs. |
+
+| [Pharmacy Management System](Pharmacy%20Management%20System.py) | Basic pharmacy management operations. |
+
+| [Medicine Information System](Medicine_information_system.py) | Searches and displays medicine information. |
 
 2. 📊 Pharmaceutical Data Analysis & Statistics
 
-Project| Description
-"Pandas Data Analysis" (Pandas_data_spreadsheet.py)| DataFrames, data manipulation and analysis using Pandas.
-"Analysis of Data" (Analysis_of_data.py)| Practical data analysis using Python.
-"Standard Deviation & Treatment Response Summary" (Standard_deviation%26TRS.py)| Statistical calculations, standard deviation and treatment response analysis.
-"Correlation & Regression Analysis" (Correlation_Regression_Analysis.py)| Studies relationships between variables and performs regression-based predictions.
+Project| Description |
+
+| [Pandas Data Analysis](Pandas_data_spreadsheet.py) | DataFrames and data manipulation. |
+
+| [Statistical Analysis](Standard_deviation%26TRS.py) | Mean, variance and standard deviation. |
+
+| [Data Analysis](Analysis_of_data.py) | Pharmaceutical data analysis. |
+
+| [Correlation and Regression](Correlation_Regression_Analysis.py) | Correlation and prediction. |
 
 3. 🤖 Machine Learning Projects
 
 Project| Description
-"Machine Learning Model Evaluation" (1st_ML_model_evaluation_project.py)| Implements train-test splitting, linear regression, predictions and model evaluation using MAE, MSE and R².
+
+| [Machine Learning Model Evaluation](1st_ML_model_evaluation.py) | Train-test split, predictions, MAE, MSE and R-squared. |
 
 ---
 
