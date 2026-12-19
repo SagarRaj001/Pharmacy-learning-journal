@@ -62,7 +62,7 @@ This repository contains practical projects developed throughout my learning jou
 
 | [Pharmacy Bill Calculator](Pharmacy_bill_calculator.py) | Calculates medicine bills and total costs. |
 
-| [Pharmacy Management System](Pharmacy%20Management%20System.py) | Basic pharmacy management operations. |
+| [Pharmacy Management System](Pharmacy_Management_System.py) | Basic pharmacy management operations. |
 
 | [Medicine Information System](Medicine_information_system.py) | Searches and displays medicine information. |
 
@@ -82,7 +82,7 @@ Project| Description |
 
 Project| Description
 
-| [Machine Learning Model Evaluation](1st_ML_model_evaluation.py) | Train-test split, predictions, MAE, MSE and R-squared. |
+| [Machine Learning Model Evaluation](1st_ML_model_evaluation_project.py) | Train-test split, predictions, MAE, MSE and R-squared. |
 
 ---
 
