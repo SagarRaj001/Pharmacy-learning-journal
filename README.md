@@ -62,8 +62,7 @@ This repository contains practical projects developed throughout my learning jou
 
 | [Pharmacy Bill Calculator](Pharmacy_bill_calculator.py) | Calculates medicine bills and total costs. |
 
-| [Pharmacy Management System_]
-(Pharmacy_Management_System_.py) | Basic pharmacy management operations. |
+| [Pharmacy Management System](pharmacy_management_system.py) | Basic pharmacy management operations. |
 
 | [Medicine Information System](Medicine_information_system.py) | Searches and displays medicine information. |
 
